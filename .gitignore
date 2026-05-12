@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+uploads/
+chat_history.db
+.env
+venv/

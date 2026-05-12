@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup - AI Student Assistant</title>
+
+    <style>
+        body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    background: linear-gradient(
+        -45deg,
+        #0f2027,
+        #203a43,
+        #2c5364,
+        #1c92d2
+    );
+
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+}
+
+    .box {
+    background: rgba(255,255,255,0.08);
+
+    padding: 45px 35px;
+
+    border-radius: 22px;
+
+    backdrop-filter: blur(12px);
+
+    text-align: center;
+
+    width: 360px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,0.35),
+    0 0 20px rgba(0,255,255,0.08);
+}
+
+    input {
+    width: 100%;
+
+    padding: 14px;
+
+    margin: 12px 0;
+
+    border: none;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+}
+
+input:focus{
+    box-shadow: 0 0 12px rgba(0,198,255,0.4);
+}
+
+.btn {
+
+    width: 100%;
+
+    height: 50px;
+
+    background: #00c6ff;
+
+    border: none;
+
+    border-radius: 12px;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin-top: 10px;
+}
+
+
+.btn:hover {
+
+    background: #0072ff;
+
+    transform: scale(1.03);
+
+    box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+
+@keyframes gradientMove {
+
+    0%{
+        background-position: 0% 50%;
+    }
+
+    50%{
+        background-position: 100% 50%;
+    }
+
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1 style="margin-bottom: 30px;">Create Account 🚀</h1>
+
+    <form method="POST">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="email" name="email" placeholder="Enter Email" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+
+        <button type="submit" class="btn">Signup</button>
+    </form>
+</div>
+
+</body>
+</html>

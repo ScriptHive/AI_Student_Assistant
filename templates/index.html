@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Student Assistant</title>
+    <style>
+        body{
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background: linear-gradient(
+        -45deg,
+        #0f2027,
+        #203a43,
+        #2c5364,
+        #1c92d2
+    );
+
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+}
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 20px;
+            opacity: 0.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            background: #00c6ff;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0072ff;
+            transform: scale(1.05);
+            transition: scale(1.05);
+            box-shadow: 0 0 20px rgba(0,255,255,0.5);
+        }
+
+        @keyframes gradientMove {
+
+    0%{
+        background-position: 0% 50%;
+    }
+
+    50%{
+        background-position: 100% 50%;
+    }
+
+    100%{
+        background-position: 0% 50%;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>AI Student Assistant 🚀</h1>
+    <p>Your smart learning partner</p>
+
+    <a href="/login">
+        <button class="btn">Get Started</button>
+    </a>
+</div>
+
+</body>
+</html>
